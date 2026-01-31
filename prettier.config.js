@@ -1,0 +1,14 @@
+export default {
+  printWidth: 100,
+  tabWidth: 2,
+  useTabs: false,
+  semi: true,
+  singleQuote: true,
+  trailingComma: 'all',
+  bracketSpacing: true,
+  arrowParens: 'always',
+  proseWrap: 'preserve',
+  htmlWhitespaceSensitivity: 'ignore',
+  endOfLine: 'lf',
+  plugins: ['prettier-plugin-tailwindcss'],
+};
